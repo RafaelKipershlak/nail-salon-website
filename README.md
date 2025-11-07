@@ -2,7 +2,7 @@
 
 A client-facing website developed for a local nail salon, functioning as a small business management application. The site features two primary modules: an interactive appointment booking system and a multi-course registration system.
 
-It also includes a client-side administrator panel to view and manage all submissions. This project was developed as part of our 3rd-semester coursework in a team of four students.
+It also includes a client-side administrator panel to view and manage all submissions.
 
 ## 🚀 Key Features
 
@@ -41,3 +41,7 @@ My specific responsibilities included:
 * CSS3
 * JavaScript (ES6+)
 * Visual Studio Code
+
+## 🤝 Team
+This project was a collaborative effort, developed as part of our 3rd-semester coursework by a team of four students.
+My specific contribution is detailed in the "My Contribution" section above.
