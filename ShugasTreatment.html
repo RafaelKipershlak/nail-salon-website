@@ -1,0 +1,180 @@
+<html>
+    <head>
+        <title>Shuga's Treatment</title>
+        <script src="ShugaSite.js"></script>
+        <script src="readAndWriteData.js"></script>
+        <link rel="stylesheet" href="ShugaSite.css">
+    </head>
+
+    <body>
+		<table id="LogoSite">
+				<tr>
+					<td>
+						<img src="ShugaLOGO-removebg.png" width="200",height="200">
+					</td>
+				</tr>
+			</table>
+        <h1 id="header1">Appointment request</br></br></h1>
+
+        <form>
+            <table id="AppointmentTableForm">
+                <tr>
+                    <td>
+                        First Name: <input type="text" id="fname" name="fname">
+                    </td>
+                    <td>
+                        Last Name: <input type="text" id="lname" name="lname">
+                    </td>
+                </tr> 
+                
+                <tr>
+                    <td></br>
+                        Phone Number: 
+                        <select id="areaCode" name="areaCode">
+							<option value="empty"></option>
+                            <option value="050">050</option>
+                            <option value="051">051</option>
+                            <option value="052">052</option>
+                            <option value="053">053</option>
+                            <option value="054">054</option>
+                            <option value="055">055</option>
+                            <option value="057">057</option>
+                            <option value="058">058</option>
+                        </select>
+                        <input type="text" id="restNum" pattern="[0-9]{7}" name="restNum">
+                    </td> 
+                </tr>
+
+                <tr>
+                    <td></br>
+                        Choose treatment: </br>
+                        <input type = "radio" id="hands" name="treatment" value="hands">Hands </br>
+                        <input type = "radio" id="legs" name="treatment" value="legs">Legs </br>
+                        <input type = "radio" id="hands + legs" name="treatment" value="hands + legs">Hands + Legs </br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td></br>
+                        Choose day:</br>
+                        <input type = "radio" id="sunday" name="days" value="sunday">Sun</br>
+                        <input type = "radio" id="monday" name="days" value="monday">Mon</br>
+                        <input type = "radio" id="tuesday" name="days" value="tuesday">Tue</br>
+                        <input type = "radio" id="wednesday" name="days" value="wednesday">Wed</br>
+                        <input type = "radio" id="thursday" name="days" value="thursday">Thu</br>
+                    </td>    
+
+                    <td></br></br>
+                        Choose Times:</br>
+                        <input type="checkbox" id="hour1" name="hour1" value="07:00 - 09:00"> 07:00 - 09:00 </br>
+                        <input type="checkbox" id="hour2" name="hour2" value="09:00 - 11:00"> 09:00 - 11:00 </br>
+                        <input type="checkbox" id="hour3" name="hour3" value="11:00 - 13:00"> 11:00 - 13:00 </br>
+                        <input type="checkbox" id="hour4" name="hour4" value="13:00 - 15:00"> 13:00 - 15:00 </br>
+                        <input type="checkbox" id="hour5" name="hour5" value="15:00 - 17:00"> 15:00 - 17:00 </br>
+                        <input type="checkbox" id="hour6" name="hour6" value="17:00 - 19:00"> 17:00 - 19:00 </br>
+                    </td>
+                </tr>
+				<tr>
+					<td>New customer?</br>
+                        <input type = "radio" id="New" name="Customer" value="New">Yes</br>
+                        <input type = "radio" id="Old" name="Customer" value="Old">No</br></br>
+                        New customers must upload image of your hands.</br>
+                        Old customers attach image if you need Complement for nails.
+					</td>
+					<td>
+                        
+                        <div id="dragArea">
+                            <div id="iconContainer"> <img src="icon.png" id="cloudIcon"> </div>
+                            <header id="ddHeader">Drag & Drop to Upload File</header>
+                            <span id="Or">OR</span>
+                            <button id="browseFileButton">Browse File</button>
+                            <input type="file" id="fileInputHiddenButton" hidden accept=".jpg, .jpeg, .png">
+                        </div>
+                    
+                        <script src="ShugaSite.js"></script>
+                        <script>
+                            initializeDragAndDrop(); //initialize Drag&Drop region
+                        </script>
+					</td>
+				</tr>
+				<tr><td></br></br></td></tr>
+                <tr>
+                    <table id="priceTreatment" border=2>
+                        <tr></br>
+                          <th>hands</th><th>legs</th><th>hands + legs</th>
+                        </tr>
+                        <tr>
+                          <td> 150 ₪ </td><td> 120 ₪ </td><td> 260 ₪ </td>
+                        </tr>
+                      </table>
+                </tr>                
+            
+            </table></br></br></br>
+			<table id="buttonsOrder">
+				<tr>
+					<td> <input type="button" value="Send Form" id="FormButtons" onclick="verifyInput()"></br></br> </td>
+					<td></td>
+					<td> <input type="button" value="Clean Form" id="FormButtons" onclick="cleanForm()"></br></br> </td>
+				</tr>
+				<tr><td></br></br></td></tr>
+				<tr><td></td><td>
+				<p id="res"></p>
+				</td><td></td></tr>
+			<tr><td></td>
+			<td> <input type="button" value="Return to home page" id="button" onclick="returnToHomePage()"></td>
+			<td></td></tr>
+			</table>
+        </form>
+        <div  id="headerfooter">
+			<hr width="100%" size="5" color="gray" noshade>
+			<table id="homepagefooter">
+			<tr>
+				<td>
+				<h1 id="footerlink">How to find us:</h1> 
+				</td>
+			</tr>
+				<tr>
+					<td>
+						<h2 id="footerlink"> nachlieli 6 acre</h2>
+					</td>
+					<td>
+						<a href="https://www.waze.com/en/live-map/directions?latlng=32.94332955212576%2C35.079624652862556"> <img src="WazeIcon.png" width="50",height="50"> </a>
+					</td>
+					<td>
+					<a href="https://maps.app.goo.gl/t9fMkmU8LuSyyaQbA"> <img src="google-mapsIcon.png" width="50",height="50"> </a>
+					</td>
+					<td>
+						<a href="https://www.instagram.com/nails.by.avishag?igsh=dXFvbjZwam1hZzBi"> <img src="instagram.png" width="50",height="50"> </a>
+					</td>
+				</tr>
+			</table>
+			<table id="homepagefooter">
+			<tr><td></td><td></td><td></td><td></td><td></td>
+			<td>
+				<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+				<div class="elfsight-app-f3b5f7cc-a7f1-4420-9ab3-421acc362153" data-elfsight-app-lazy></div>
+			</td>
+			<td></td><td></td><td></td><td></td><td></td>
+			<td>
+					<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3348.2875386687715!2d35.0796512!3d32.9434171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151dc8e3cecebc0d%3A0x3f2caeb52a6b0226!2z16DXl9ec15nXkNec15kgNiwg16LXm9eV!5e0!3m2!1siw!2sil!4v1709053426246!5m2!1siw!2sil" width="540" height="326" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+			
+			</td>
+			<td></td><td></td><td></td><td></td><td></td>
+			<td>
+					
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/Ne-bND7Igjo?si=dgNyW5U-iqYF92KJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</td></tr>
+			<tr><td></td><td></td><td></td><td></td><td></td><td></td>
+			<td></td><td></td><td></td><td></td><td></td>
+			<td>
+				
+					<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+					<div class="elfsight-app-f64c1d9e-c070-47a7-9731-ba6ebde53092" data-elfsight-app-lazy></div>
+			
+			</td></tr>
+			
+			<tr><td></td><td></br></td></tr><tr><td></br></td></tr><tr><td></br></td></tr>
+			</table>
+			</div>
+    </body>
+</html>

@@ -1,0 +1,166 @@
+<html>
+		<head>
+				<title> Shuga's Courses </title>
+				<link rel="stylesheet" href="Shugasite.css">
+				<script src="ShugaSite.js"></script>
+				<script src="readAndWriteData.js"></script>
+
+		</head>
+		
+		<body>
+			<form id='courseappointment'>
+			<table id="LogoSite">
+				<tr>
+					<td>
+						<img src="ShugaLOGO-removebg.png" width="200",height="200">
+					</td>
+				</tr>
+			</table>
+				<h1 id="header1"> Course registration </h1>
+				<table id="AppointmentTableForm">
+                <tr>
+					<td>
+						First name: <input type='text' id='fname' name='fname'>
+					</td>
+					<td>
+						Last name: <input type='text' id='lname' name='lname'>
+					</td>
+				</tr>
+				<tr><td>
+				Phone number:
+				<select id="phonenum" name="phonenum">
+						<option value="empty"></option>
+						<option value="050">050</option>
+						<option value="051">051</option>
+						<option value="052">052</option>
+						<option value="053">053</option>
+						<option value="054">054</option>
+						<option value="055">055</option>
+						<option value="057">057</option>
+						<option value="058">058</option>
+				</select>
+				<input type='text' id='sevendigitsnum' pattern="[0-9]{7}" name='sevendigitsnum'> </br>
+				</td></tr>
+				<tr><td></br>
+				</td></tr>
+				<tr><td>
+				Choose your course:</br>
+				<table id="AppointmentTableForm">
+						<tr>
+							<td><input type="checkbox" id="Gelforstarters" name="course" value="Gel for starters ">Gel menicor</td>
+							<td><select id="Gelforstartershours" name="Gelforstartershours"></br>
+								<option value="empty"></option>
+								<option value="Once a week every Sunday at 10:00-14:00 (3.3.24 - 31.3.24)">Once a week every Sunday at 10:00-14:00 (3.3.24 - 31.3.24)</option>
+								<option value="Once a week every Thursday at 18:00-22:00 (7.3.24 - 4.4.24)">Once a week every Thursday at 18:00-22:00 (7.3.24 - 4.4.24)</option></td>
+						</tr>
+						
+						<tr>
+							<td><input type="checkbox" id="NailsDecorations" name="course" value="Nails Decorations course ">Nails decorations</td>
+							<td><select id="NailsDecorationsshours" name="NailsDecorationsshours"></br>
+								<option value="empty"></option>
+								<option value="On 6.3.24 Wednesday at 19:00-23:00">6.3.24 Wednesday at 19:00-23:00</option>
+								<option value="On 13.3.24 Wednesday at 19:00-23:00">13.3.24 Wednesday at 19:00-23:00</option>
+								<option value="On 20.3.24 Wednesday at 19:00-23:00">20.3.24 Wednesday at 19:00-23:00</option>
+								<option value="On 27.3.24 Wednesday at 19:00-23:00">27.3.24 Wednesday at 19:00-23:00</option>
+								</td>
+						</tr>
+						<tr>
+							<td><input type="checkbox" id="Nailforms" name="course" value="Nail forms course ">Nail forms</td>
+							<td><select id="Nailsformshours" name="Nailsformshours"></br>
+								<option value="empty"></option>
+								<option value="On Monday and Wednesday at 18:00-22:00 (4.3.24 + 6.3.24)">Monday and Wednesday at 18:00-22:00 (4.3.24 + 6.3.24)</option>
+								<option value="On Monday and Wednesday at 18:00-22:00 (11.3.24 + 13.3.24)">Monday and Wednesday at 18:00-22:00 (11.3.24 + 13.3.24)</option>
+								<option value="On Monday and Wednesday at 18:00-22:00 (18.3.24 + 20.3.24)">Monday and Wednesday at 18:00-22:00 (18.3.24 + 20.3.24)</option>
+								<option value="On Monday and Wednesday at 18:00-22:00 (25.3.24 + 27.3.24)">Monday and Wednesday at 18:00-22:00 (25.3.24 + 27.3.24)</option>
+							</td>
+						</tr>
+						<tr>
+							<td><input type="checkbox" id="Levelupcourse" name="course" value="Level up course ">Level up course</td>
+							<td><select id="leveluphours" name="leveluphours"></br>
+								<option value="empty"></option>
+								<option value="On Thursday at 18:00-22:00 (07.03.24)">Thursday at 18:00-22:00 (07.03.24)</option>
+								<option value="On Thursday at 18:00-22:00 (14.03.24)">Thursday at 18:00-22:00 (14.03.24)</option>
+								<option value="On Thursday at 18:00-22:00 (21.03.24)">Thursday at 18:00-22:00 (21.03.24)</option>
+								<option value="On Thursday at 18:00-22:00 (28.03.24)">Thursday at 18:00-22:00 (28.03.24)</option>
+							</td>
+						</tr>
+						<tr><td></br></td></tr>
+						<tr><td></br></td></tr>
+				</table>
+				</td></tr>
+				</br></br>
+				<table id="priceTreatment" border=2>
+						<tr> <td><b> Gel menicor</b> </td> <td> 3000 ₪ </td> </tr>
+						<tr> <td><b> Nails decorations</b> </td> <td> 800  ₪ </td> </tr>
+						<tr> <td><b> Nail forms</b> </td> <td> 2000 ₪ </td> </tr>
+						<tr> <td><b> Level up course</b> </td> <td> 1200 ₪ </td> </tr>
+				</table>
+				</br></br>
+				<table id="buttonsOrder">
+				<tr>
+					<td> <input type="button" value="Send Form" id="FormButtons" onclick="generateText()"></br></br> </td>
+					<td></td>
+					<td> <input type="button" value="Clean Form" id="FormButtons" onclick="cleanFormCourse()"></br></br> </td>
+				</tr>
+				<tr><td></br></br></td></tr>
+				<tr><td></td><td>
+					<p id="SentFormMessage"> </p>
+				</td><td></td></tr>
+			<tr><td></td>
+			<td> <input type="button" value="Return to home page" id="button" onclick="returnToHomePage()"></td>
+			<td></td></tr>
+				</table>
+			</form>
+			<div  id="headerfooter">
+				<hr width="100%" size="5" color="gray" noshade>
+				<table id="homepagefooter">
+				<tr>
+					<td>
+					<h1 id="footerlink">How to find us:</h1> 
+					</td>
+				</tr>
+					<tr>
+						<td>
+							<h2 id="footerlink"> nachlieli 6 acre</h2>
+						</td>
+						<td>
+							<a href="https://www.waze.com/en/live-map/directions?latlng=32.94332955212576%2C35.079624652862556"> <img src="WazeIcon.png" width="50",height="50"> </a>
+						</td>
+						<td>
+						<a href="https://maps.app.goo.gl/t9fMkmU8LuSyyaQbA"> <img src="google-mapsIcon.png" width="50",height="50"> </a>
+						</td>
+						<td>
+							<a href="https://www.instagram.com/nails.by.avishag?igsh=dXFvbjZwam1hZzBi"> <img src="instagram.png" width="50",height="50"> </a>
+						</td>
+					</tr>
+				</table>
+				<table id="homepagefooter">
+				<tr><td></td><td></td><td></td><td></td><td></td>
+				<td>
+					<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+					<div class="elfsight-app-f3b5f7cc-a7f1-4420-9ab3-421acc362153" data-elfsight-app-lazy></div>
+				</td>
+				<td></td><td></td><td></td><td></td><td></td>
+				<td>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3348.2875386687715!2d35.0796512!3d32.9434171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151dc8e3cecebc0d%3A0x3f2caeb52a6b0226!2z16DXl9ec15nXkNec15kgNiwg16LXm9eV!5e0!3m2!1siw!2sil!4v1709053426246!5m2!1siw!2sil" width="540" height="326" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+				
+				</td>
+				<td></td><td></td><td></td><td></td><td></td>
+				<td>
+						
+						<iframe width="560" height="315" src="https://www.youtube.com/embed/Ne-bND7Igjo?si=dgNyW5U-iqYF92KJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</td></tr>
+				<tr><td></td><td></td><td></td><td></td><td></td><td></td>
+				<td></td><td></td><td></td><td></td><td></td>
+				<td>
+					
+						<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+						<div class="elfsight-app-f64c1d9e-c070-47a7-9731-ba6ebde53092" data-elfsight-app-lazy></div>
+				
+				</td></tr>
+				
+				<tr><td></td><td></br></td></tr><tr><td></br></td></tr><tr><td></br></td></tr>
+				</table>
+				</div>
+		</body>
+</html>
